@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KYMEET Perfumes | كيميت للعطور الأصلية في مصر</title>
+  <meta name="description" content="متجر KYMEET Perfumes للعطور الأصلية والمستوردة في مصر — قصة، إبراق، ريحان، لطافة، باريس كورنر وعربيات. شحن لجميع المحافظات ودفع عند الاستلام أو إنستاباي." />
+  <meta name="theme-color" content="#0B0A09" />
+
+  <!-- Luxury Arabic & Editorial Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <!-- Top Announcement Ticker -->
+  <div class="announcement-bar" role="region" aria-label="العروض والإشعارات">
+    <div class="container announcement-inner">
+      <div class="announcement-track">
+        <span class="announcement-item" data-i18n="announce_1">✦ شحن مجاني للطلبات فوق 2,500 ج.م لجميع محافظات مصر</span>
+        <span class="announcement-sep" aria-hidden="true">•</span>
+        <span class="announcement-item" data-i18n="announce_2">الدفع عند الاستلام أو عبر InstaPay وفودافون كاش</span>
+        <span class="announcement-sep" aria-hidden="true">•</span>
+        <span class="announcement-item" data-i18n="announce_3">استخدم كود <strong>KYMEET10</strong> لخصم 10% على طلبك الأول</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Glass Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <!-- Mobile Menu Toggle -->
+      <button class="icon-btn mobile-only" id="mobileMenuBtn" aria-label="فتح القائمة" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="17" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+
+      <!-- Brand Logo -->
+      <a href="#top" class="brand-logo" aria-label="KYMEET Perfumes الرئيسية">
+        <span class="logo-emblem" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 36 36" fill="none">
+            <path d="M18 3L31 18L18 33L5 18L18 3Z" stroke="currentColor" stroke-width="1.5" />
+            <path d="M18 9L25.5 18L18 27L10.5 18L18 9Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1.2" />
+            <circle cx="18" cy="18" r="2.4" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="logo-text-group">
+          <span class="logo-wordmark">KYMEET</span>
+          <span class="logo-sub" data-i18n="brand_sub">PERFUMES • كيميت</span>
+        </span>
+      </a>
+
+      <!-- Main Navigation -->
+      <nav class="main-nav" aria-label="التنقل الرئيسي">
+        <a href="#collections" class="nav-link" data-i18n="nav_collections">المجموعات</a>
+        <a href="#catalog" class="nav-link" data-i18n="nav_shop">تسوق العطور</a>
+        <a href="#brands" class="nav-link" data-i18n="nav_brands">البراندات</a>
+        <a href="#finder-banner" class="nav-link nav-link-accent" data-i18n="nav_finder">مكتشف عطرك</a>
+        <a href="#contact" class="nav-link" data-i18n="nav_contact">تواصل معنا</a>
+      </nav>
+
+      <!-- Header Utility Actions -->
+      <div class="header-actions">
+        <button class="icon-btn" id="searchToggleBtn" aria-label="بحث عن عطر" title="بحث">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="20" y1="20" x2="16.2" y2="16.2" />
+          </svg>
+        </button>
+
+        <div class="lang-switcher" role="group" aria-label="تبديل اللغة / Language Switcher">
+          <button type="button" class="lang-opt active" data-set-lang="ar" aria-pressed="true">عربي</button>
+          <button type="button" class="lang-opt" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button class="icon-btn" id="themeToggleBtn" aria-label="تبديل الوضع الليلي والنهاري" title="تبديل المظهر">
+          <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg class="icon-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" /><line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" /><line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" /><line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" /><line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+        </button>
+
+        <button class="icon-btn badge-btn" id="wishlistOpenBtn" aria-label="المفضلة" title="المفضلة">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+          </svg>
+          <span class="count-badge" id="wishlistCount" hidden>0</span>
+        </button>
+
+        <button class="cart-trigger-btn" id="cartOpenBtn" aria-label="سلة التسوق">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span class="cart-btn-label desktop-only" data-i18n="cart_label">السلة</span>
+          <span class="cart-count-pill" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Expandable Live Search Bar -->
+    <div class="search-overlay" id="searchOverlay" hidden>
+      <div class="container search-overlay-inner">
+        <div class="search-input-wrap">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="20" y1="20" x2="16.2" y2="16.2" />
+          </svg>
+          <input type="search" id="globalSearchInput" data-i18n-placeholder="search_placeholder" placeholder="ابحث عن عطر، براند (قصة، إبراق، ريحان...) أو نوتة عطرية (عود، فانيليا، مسك)..." autocomplete="off" />
+          <button class="search-close-btn" id="searchCloseBtn" aria-label="إغلاق البحث">✕</button>
+        </div>
+        <div class="search-quick-tags">
+          <span class="quick-tag-label" data-i18n="trending_searches">الأكثر بحثاً:</span>
+          <button class="quick-tag" data-search="Gissah" data-i18n="qtag_gissah">Gissah قصة</button>
+          <button class="quick-tag" data-search="Ibraq" data-i18n="qtag_ibraq">Ibraq إبراق</button>
+          <button class="quick-tag" data-search="Rayhaan" data-i18n="qtag_rayhaan">Rayhaan ريحان</button>
+          <button class="quick-tag" data-search="Musk" data-i18n="qtag_musk">مسك باودر</button>
+          <button class="quick-tag" data-search="Tobacco">Arabian Tobacco</button>
+        </div>
+        <div class="search-results-preview" id="searchResultsPreview" hidden></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-drawer" id="mobileNavDrawer" hidden>
+    <div class="drawer-backdrop" data-close-mobile></div>
+    <div class="mobile-nav-panel">
+      <div class="mobile-nav-head">
+        <span class="logo-wordmark">KYMEET</span>
+        <button class="icon-btn" data-close-mobile aria-label="إغلاق القائمة">✕</button>
+      </div>
+      <nav class="mobile-nav-links">
+        <a href="#collections" class="mobile-link" data-close-mobile data-i18n="nav_collections">المجموعات</a>
+        <a href="#catalog" class="mobile-link" data-close-mobile data-i18n="nav_shop">تسوق العطور</a>
+        <a href="#brands" class="mobile-link" data-close-mobile data-i18n="nav_brands">البراندات</a>
+        <a href="#finder-banner" class="mobile-link" data-close-mobile data-i18n="nav_finder">مكتشف عطرك</a>
+        <a href="#contact" class="mobile-link" data-close-mobile data-i18n="nav_contact">تواصل معنا</a>
+      </nav>
+      <div class="mobile-nav-footer">
+        <div class="mobile-lang-row">
+          <span data-i18n="language_label">اللغة:</span>
+          <div class="lang-switcher" role="group" aria-label="Language">
+            <button type="button" class="lang-opt active" data-set-lang="ar" aria-pressed="true">العربية</button>
+            <button type="button" class="lang-opt" data-set-lang="en" aria-pressed="false">English</button>
+          </div>
+        </div>
+        <p data-i18n="office_address">مكتب G2، 3 شارع مكرم عبيد، مدينة نصر، القاهرة</p>
+        <p>admin@kymeet-perfumes.com</p>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Editorial Luxury Hero Section -->
+    <section class="hero-section">
+      <div class="hero-bg-media">
+        <img src="assets/images/hero-perfume.jpg" alt="عطور كيميت الفاخرة - KYMEET Perfumes" class="hero-bg-img" />
+        <div class="hero-vignette"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy" data-aos="fade-up" data-aos-duration="900">
+          <div class="eyebrow-badge">
+            <span class="pulse-dot"></span>
+            <span data-i18n="hero_eyebrow">دار العطور الأصلية في مصر • أصلية 100%</span>
+          </div>
+          <h1 class="hero-title" data-i18n="hero_title">
+            فخامة الشرق وعبق <span class="gold-italic">العالمية</span> في زجاجة واحدة
+          </h1>
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            نختار لك بعناية أرقى الإصدارات الأصلية من دور العطور الخليجية والعالمية مثل قصة وإبراق وريحان ولطافة — مع تجربة تسوق استثنائية وتوصيل سريع لكل محافظات مصر.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#catalog" class="btn btn-primary btn-lg" data-i18n="hero_cta_shop">استكشف التشكيلة</a>
+            <button class="btn btn-outline-light btn-lg" id="openQuizHeroBtn" data-i18n="hero_cta_quiz">
+              <span>✦</span> اكتشف عطرك المثالي
+            </button>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong class="metric-num">100%</strong>
+              <span class="metric-label" data-i18n="metric_authentic">عطور أصلية مضمونة</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <strong class="metric-num">12+</strong>
+              <span class="metric-label" data-i18n="metric_brands">دار عطور عالمية وخليجية</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <strong class="metric-num">27</strong>
+              <span class="metric-label" data-i18n="metric_gov">محافظة شحن ودفع عند الاستلام</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating Featured Spotlight Card -->
+        <aside class="hero-spotlight" data-aos="fade-up" data-aos-delay="200" data-aos-duration="900" aria-label="العطر المختار">
+          <div class="spotlight-tag" data-i18n="spotlight_tag">إصدار حصري • الأكثر طلباً</div>
+          <div class="spotlight-body">
+            <div class="spotlight-meta">
+              <span class="spotlight-brand" data-i18n="spotlight_brand">GISSAH • قصة</span>
+              <h2 class="spotlight-name">Gissah Sky Eau de Parfum</h2>
+              <p class="spotlight-notes" data-i18n="spotlight_notes">زعفران • عود كمبودي • عنبر دافئ</p>
+            </div>
+            <div class="spotlight-footer">
+              <div class="spotlight-price">5,300 <small data-i18n="currency">ج.م</small></div>
+              <button class="btn btn-gold-sm" data-quick-view="gissah-sky" data-i18n="view_details">التفاصيل</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Trust & Payment Assurance Strip -->
+    <section class="trust-strip" aria-label="مميزات المتجر">
+      <div class="container trust-grid">
+        <div class="trust-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="trust-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <path d="M9 12l2 2 4-4" />
+            </svg>
+          </div>
+          <div>
+            <h3 data-i18n="trust_1_t">أصالة مضمونة 100%</h3>
+            <p data-i18n="trust_1_d">جميع العطور مستوردة بأختام المصنع الأصلية</p>
+          </div>
+        </div>
+        <div class="trust-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="trust-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <rect x="1" y="3" width="15" height="13" rx="1" />
+              <polygon points="16 8 20 8 23 11 23 16 16 16 16 8" />
+              <circle cx="5.5" cy="18.5" r="2.5" /><circle cx="18.5" cy="18.5" r="2.5" />
+            </svg>
+          </div>
+          <div>
+            <h3 data-i18n="trust_2_t">شحن لجميع المحافظات</h3>
+            <p data-i18n="trust_2_d">تغليف فاخر آمن وتوصيل سريع خلال 24-72 ساعة</p>
+          </div>
+        </div>
+        <div class="trust-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="trust-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <rect x="2" y="5" width="20" height="14" rx="2" />
+              <line x1="2" y1="10" x2="22" y2="10" />
+            </svg>
+          </div>
+          <div>
+            <h3 data-i18n="trust_3_t">دفع عند الاستلام وإلكتروني</h3>
+            <p data-i18n="trust_3_d">COD، InstaPay، فودافون، أورنج واتصالات كاش</p>
+          </div>
+        </div>
+        <div class="trust-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="trust-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg>
+          </div>
+          <div>
+            <h3 data-i18n="trust_4_t">استشارة عطرية مجانية</h3>
+            <p data-i18n="trust_4_d">نساعدك تختار العطر الأنسب لشخصيتك ومناسباتك</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Olfactory Collections -->
+    <section class="section collections-section" id="collections">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <div>
+            <span class="section-eyebrow" data-i18n="col_eyebrow">مختارات كيميت</span>
+            <h2 class="section-title" data-i18n="col_title">تسوّق حسب الأجواء والمناسبة</h2>
+          </div>
+          <p class="section-desc" data-i18n="col_desc">
+            سواء كنت تبحث عن عطر شرقي دافئ للشتاء، حضور آسر للسهرات، أو نعومة المسك اليومي — ابدأ من هنا.
+          </p>
+        </div>
+
+        <div class="collections-bento">
+          <button class="collection-card" data-aos="fade-up" data-aos-delay="0" data-filter-occasion="oriental">
+            <img src="assets/images/perfume-oriental.jpg" alt="عطور شرقية وشتوية" loading="lazy" />
+            <span class="collection-count">6 <span data-i18n="perfumes_word">عطور</span></span>
+            <div class="collection-overlay">
+              <h3 data-i18n="col_oriental">عطور شرقية وشتوية</h3>
+              <p data-i18n="col_oriental_d">نفحات العود، التبغ العربي، الزعفران والعنبر الدافئ</p>
+              <span class="collection-cta" data-i18n="explore_now">تصفح المجموعة ←</span>
+            </div>
+          </button>
+
+          <button class="collection-card" data-aos="fade-up" data-aos-delay="90" data-filter-occasion="night">
+            <img src="assets/images/perfume-night.jpg" alt="عطور ليلية وسهرات" loading="lazy" />
+            <span class="collection-count">5 <span data-i18n="perfumes_word">عطور</span></span>
+            <div class="collection-overlay">
+              <h3 data-i18n="col_night">عطور السهرات الليلية</h3>
+              <p data-i18n="col_night_d">ثبات فائق وفوحان يلفت الأنظار في كل مناسبة</p>
+              <span class="collection-cta" data-i18n="explore_now">تصفح المجموعة ←</span>
+            </div>
+          </button>
+
+          <button class="collection-card" data-aos="fade-up" data-aos-delay="180" data-filter-occasion="musk">
+            <img src="assets/images/perfume-musk.jpg" alt="مجموعة المسك والباودر" loading="lazy" />
+            <span class="collection-count">4 <span data-i18n="perfumes_word">عطور</span></span>
+            <div class="collection-overlay">
+              <h3 data-i18n="col_musk">المسك والنعومة اليومية</h3>
+              <p data-i18n="col_musk_d">مسك باودر وميني مسك بلمسة نظافة راقية</p>
+              <span class="collection-cta" data-i18n="explore_now">تصفح المجموعة ←</span>
+            </div>
+          </button>
+
+          <button class="collection-card" data-aos="fade-up" data-aos-delay="270" data-filter-occasion="fresh">
+            <img src="assets/images/perfume-signature.jpg" alt="عطور منعشة ويومية" loading="lazy" />
+            <span class="collection-count">5 <span data-i18n="perfumes_word">عطور</span></span>
+            <div class="collection-overlay">
+              <h3 data-i18n="col_fresh">إصدارات يومية ومنعشة</h3>
+              <p data-i18n="col_fresh_d">توازن متقن بين الحمضيات الإيطالية والأخشاب العصرية للعمل والنهار</p>
+              <span class="collection-cta" data-i18n="explore_now">تصفح المجموعة ←</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brands Marquee / Showcase -->
+    <section class="section brands-section" id="brands">
+      <div class="container">
+        <div class="section-header centered" data-aos="fade-up">
+          <span class="section-eyebrow" data-i18n="brands_eyebrow">تسوق حسب البراند</span>
+          <h2 class="section-title" data-i18n="brands_title">أشهر دور العطور العربية والعالمية</h2>
+        </div>
+
+        <div class="brands-grid" id="brandsGrid" role="list">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Product Catalog -->
+    <section class="section catalog-section" id="catalog">
+      <div class="container">
+        <div class="section-header centered" data-aos="fade-up">
+          <span class="section-eyebrow" data-i18n="cat_eyebrow">المتجر</span>
+          <h2 class="section-title" data-i18n="cat_title">تشكيلة العطور الأصلية</h2>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="products-grid" id="productsGrid">
+          <!-- Populated dynamically by JS -->
+        </div>
+
+        <!-- Empty State -->
+        <div class="empty-catalog" id="emptyCatalog" hidden>
+          <div class="empty-icon">✦</div>
+          <h3 data-i18n="empty_title">لم نجد عطوراً تطابق بحثك حالياً</h3>
+          <p data-i18n="empty_desc">جرّب إزالة بعض الفلاتر أو استكشف كل التشكيلة الأصلية المتوفرة.</p>
+          <button class="btn btn-primary" id="emptyResetBtn" data-i18n="show_all">عرض جميع العطور</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Scent Finder Banner -->
+    <section class="section finder-banner-section" id="finder-banner">
+      <div class="container">
+        <div class="finder-banner" data-aos="zoom-in" data-aos-duration="800">
+          <div class="finder-banner-copy">
+            <span class="section-eyebrow gold-text" data-i18n="finder_eyebrow">تجربة كيميت التفاعلية</span>
+            <h2 class="finder-title" data-i18n="finder_title">محتار في اختيار عطرك القادم؟</h2>
+            <p class="finder-desc" data-i18n="finder_desc">
+              أجب على 3 أسئلة سريعة عن ذوقك والمناسبة المفضلة، وسيرشّح لك خبير كيميت الذكي أنسب 3 عطور أصلية من تشكيلتنا بدقة عالية.
+            </p>
+            <button class="btn btn-primary btn-lg" id="openQuizBannerBtn" data-i18n="finder_cta">ابدأ اختبار العطر الآن ✦</button>
+          </div>
+          <div class="finder-banner-visual">
+            <div class="olfactory-orbit">
+              <div class="orbit-ring orbit-1"></div>
+              <div class="orbit-ring orbit-2"></div>
+              <div class="orbit-center">
+                <span>KYMEET</span>
+                <small>SCENT AI</small>
+              </div>
+              <span class="orbit-note note-1" data-i18n="note_oud">عود</span>
+              <span class="orbit-note note-2" data-i18n="note_amber">عنبر</span>
+              <span class="orbit-note note-3" data-i18n="note_musk">مسك</span>
+              <span class="orbit-note note-4" data-i18n="note_vanilla">فانيليا</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews & Social Proof -->
+    <section class="section reviews-section">
+      <div class="container">
+        <div class="section-header centered" data-aos="fade-up">
+          <span class="section-eyebrow" data-i18n="reviews_eyebrow">آراء عملائنا في مصر</span>
+          <h2 class="section-title" data-i18n="reviews_title">ثقة آلاف عشّاق العطور الأصلية</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="review-stars" aria-label="5 من 5 نجوم">★★★★★</div>
+            <p class="review-text" data-i18n="rev_1_text">"طلبت Gissah Rogue و Ibraq Arabian Tobacco، التغليف كان في منتهى الفخامة والعطور أصلية 100% بالباتش كود، ووصلني الأوردر القاهرة في أقل من 24 ساعة."</p>
+            <div class="review-author">
+              <div class="author-avatar" data-i18n="rev_1_init">أ</div>
+              <div>
+                <strong data-i18n="rev_1_name">أحمد المنشاوي</strong>
+                <span data-i18n="rev_1_loc">مدينة نصر، القاهرة • عميل موثق</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card" data-aos="fade-up" data-aos-delay="120">
+            <div class="review-stars" aria-label="5 من 5 نجوم">★★★★★</div>
+            <p class="review-text" data-i18n="rev_2_text">"مسك باودر من إبراق و Gissah La Luna تحفة بجد! أفضل حاجة في كيميت إن الدفع بإنستاباي سهل جداً وخدمة العملاء ساعدوني أختار العطر المناسب للشتاء."</p>
+            <div class="review-author">
+              <div class="author-avatar" data-i18n="rev_2_init">س</div>
+              <div>
+                <strong data-i18n="rev_2_name">سلمى عبد الرحمن</strong>
+                <span data-i18n="rev_2_loc">سموحة، الإسكندرية • عميلة موثقة</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card" data-aos="fade-up" data-aos-delay="240">
+            <div class="review-stars" aria-label="5 من 5 نجوم">★★★★★</div>
+            <p class="review-text" data-i18n="rev_3_text">"ثاني تعامل مع KYMEET، جربت Rayhaan Vantage و Gissah One&amp;Only والثبات فوق الممتاز. الأسعار ممتازة مقارنة بجودة العطور الأصلية والدفع عند الاستلام مريح."</p>
+            <div class="review-author">
+              <div class="author-avatar" data-i18n="rev_3_init">ك</div>
+              <div>
+                <strong data-i18n="rev_3_name">كريم طارق</strong>
+                <span data-i18n="rev_3_loc">الشيخ زايد، الجيزة • عميل موثق</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIP Newsletter & Boutique Location Banner -->
+    <section class="section newsletter-section" id="contact">
+      <div class="container">
+        <div class="newsletter-box" data-aos="fade-up" data-aos-duration="800">
+          <div class="newsletter-copy">
+            <span class="section-eyebrow gold-text" data-i18n="club_eyebrow">نادي كيميت الخاص</span>
+            <h2 data-i18n="club_title">احصل على خصم 10% وإشعارات الإصدارات النادرة</h2>
+            <p data-i18n="club_desc">اشترك ليصلك كل جديد من عطور قصة وإبراق وريحان قبل نفاد الكمية، مع عروض حصرية لأعضاء القائمة البريدية.</p>
+          </div>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="newsletterEmail" required data-i18n-placeholder="email_placeholder" placeholder="أدخل بريدك الإلكتروني..." aria-label="البريد الإلكتروني" />
+            <button type="submit" class="btn btn-primary" data-i18n="subscribe_btn">اشترك الآن</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Luxury Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a href="#top" class="brand-logo footer-logo">
+          <span class="logo-emblem" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 36 36" fill="none">
+              <path d="M18 3L31 18L18 33L5 18L18 3Z" stroke="currentColor" stroke-width="1.5" />
+              <circle cx="18" cy="18" r="2.4" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="logo-text-group">
+            <span class="logo-wordmark">KYMEET</span>
+            <span class="logo-sub">PERFUMES • كيميت</span>
+          </span>
+        </a>
+        <p class="footer-about" data-i18n="footer_about">
+          وجهتك الموثوقة في مصر لاقتناء أرقى العطور الأصلية والمستوردة من أشهر دور العطور الخليجية والعالمية مع ضمان الأصالة وخدمة التوصيل لجميع المحافظات.
+        </p>
+        <div class="payment-badges" aria-label="وسائل الدفع المتاحة">
+          <span class="pay-pill" data-i18n="pay_cod">الدفع عند الاستلام</span>
+          <span class="pay-pill">InstaPay</span>
+          <span class="pay-pill">Vodafone Cash</span>
+          <span class="pay-pill">Orange Cash</span>
+          <span class="pay-pill">Etisalat Cash</span>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h3 data-i18n="footer_shop">تسوّق سريع</h3>
+        <ul>
+          <li><a href="#catalog" data-footer-brand="GISSAH" data-i18n="foot_gissah">عطور قصة (GISSAH)</a></li>
+          <li><a href="#catalog" data-footer-brand="IBRAQ" data-i18n="foot_ibraq">عطور إبراق (IBRAQ)</a></li>
+          <li><a href="#catalog" data-footer-brand="RAYHAAN" data-i18n="foot_rayhaan">عطور ريحان (RAYHAAN)</a></li>
+          <li><a href="#catalog" data-footer-brand="LATTAFA" data-i18n="foot_lattafa">عطور لطافة (LATTAFA)</a></li>
+          <li><a href="#catalog" data-footer-brand="PARIS CORNER" data-i18n="foot_paris">عطور Paris Corner</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h3 data-i18n="footer_policies">خدمة العملاء والسياسات</h3>
+        <ul>
+          <li><button class="footer-modal-link" data-policy="shipping" data-i18n="pol_shipping">الشحن والتوصيل للمحافظات</button></li>
+          <li><button class="footer-modal-link" data-policy="returns" data-i18n="pol_returns">سياسة الاستبدال والاسترجاع</button></li>
+          <li><button class="footer-modal-link" data-policy="authenticity" data-i18n="pol_auth">ضمان الأصالة 100%</button></li>
+          <li><button class="footer-modal-link" data-policy="faq" data-i18n="pol_faq">الأسئلة الشائعة</button></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact-col">
+        <h3 data-i18n="footer_contact">مقرنا والتواصل</h3>
+        <ul class="contact-list">
+          <li>
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </span>
+            <span data-i18n="office_address">مكتب G2، 3 شارع مكرم عبيد، مدينة نصر، القاهرة</span>
+          </li>
+          <li>
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-10 7L2 7" />
+              </svg>
+            </span>
+            <a href="mailto:admin@kymeet-perfumes.com">admin@kymeet-perfumes.com</a>
+          </li>
+          <li>
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+            </span>
+            <span data-i18n="working_hours">يومياً من 10 صباحاً حتى 10 مساءً</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2026 <strong>KYMEET Perfumes</strong>. <span data-i18n="rights">جميع الحقوق محفوظة.</span></p>
+        <p class="footer-credit">Cairo, Egypt • Original Fragrances Boutique</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Cart Drawer -->
+  <aside class="side-drawer" id="cartDrawer" hidden aria-label="سلة التسوق">
+    <div class="drawer-backdrop" data-close-drawer="cartDrawer"></div>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div>
+          <h2 data-i18n="cart_title">سلة التسوق</h2>
+          <span class="drawer-sub" id="cartSubtitle">0 منتجات</span>
+        </div>
+        <button class="icon-btn" data-close-drawer="cartDrawer" aria-label="إغلاق السلة">✕</button>
+      </div>
+
+      <!-- Free Shipping Progress Bar -->
+      <div class="shipping-progress-box">
+        <p id="shippingProgressText">أضف منتجات بقيمة 2,500 ج.م للحصول على شحن مجاني!</p>
+        <div class="progress-track">
+          <div class="progress-fill" id="shippingProgressFill" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <div class="drawer-body" id="cartItemsContainer">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="drawer-footer" id="cartFooter">
+        <!-- Promo Code -->
+        <form class="promo-form" id="promoForm">
+          <input type="text" id="promoInput" data-i18n-placeholder="promo_placeholder" placeholder="كود الخصم (جرب KYMEET10)" />
+          <button type="submit" class="btn btn-outline-dark btn-sm" data-i18n="apply_promo">تطبيق</button>
+        </form>
+        <div class="promo-applied" id="promoApplied" hidden>
+          <span data-i18n="promo_active">✦ كود <strong>KYMEET10</strong> مفعّل (-10%)</span>
+          <button type="button" id="removePromoBtn" data-i18n="remove_btn" aria-label="إزالة الكود">إزالة</button>
+        </div>
+
+        <div class="cart-summary-rows">
+          <div class="summary-row">
+            <span data-i18n="subtotal">المجموع الفرعي</span>
+            <strong id="cartSubtotal">0 ج.م</strong>
+          </div>
+          <div class="summary-row discount-row" id="cartDiscountRow" hidden>
+            <span data-i18n="discount">الخصم (10%)</span>
+            <strong id="cartDiscountAmount">-0 ج.م</strong>
+          </div>
+          <div class="summary-row total-row">
+            <span data-i18n="total">الإجمالي التقديري</span>
+            <strong id="cartTotal">0 ج.م</strong>
+          </div>
+        </div>
+
+        <button class="btn btn-primary btn-block" id="proceedCheckoutBtn" data-i18n="checkout_btn">إتمام الطلب الآن</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Slide-Over Wishlist Drawer -->
+  <aside class="side-drawer" id="wishlistDrawer" hidden aria-label="المفضلة">
+    <div class="drawer-backdrop" data-close-drawer="wishlistDrawer"></div>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div>
+          <h2 data-i18n="wishlist_title">قائمة المفضلة</h2>
+          <span class="drawer-sub" id="wishlistSubtitle">0 عطور محفوظة</span>
+        </div>
+        <button class="icon-btn" data-close-drawer="wishlistDrawer" aria-label="إغلاق المفضلة">✕</button>
+      </div>
+      <div class="drawer-body" id="wishlistItemsContainer"></div>
+    </div>
+  </aside>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal-overlay" id="productModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalProductTitle">
+    <div class="modal-backdrop" data-close-modal="productModal"></div>
+    <div class="modal-dialog product-modal-dialog">
+      <button class="modal-close-floating" data-close-modal="productModal" aria-label="إغلاق">✕</button>
+      <div class="product-modal-grid" id="productModalBody">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Fragrance Finder Quiz Modal -->
+  <div class="modal-overlay" id="quizModal" hidden role="dialog" aria-modal="true" aria-labelledby="quizModalTitle">
+    <div class="modal-backdrop" data-close-modal="quizModal"></div>
+    <div class="modal-dialog quiz-modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="section-eyebrow gold-text">KYMEET SCENT FINDER</span>
+          <h2 id="quizModalTitle" data-i18n="quiz_title">مكتشف العطر المثالي</h2>
+        </div>
+        <button class="icon-btn" data-close-modal="quizModal" aria-label="إغلاق">✕</button>
+      </div>
+      <div class="quiz-body" id="quizBody">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal (Egypt COD + InstaPay + Wallets) -->
+  <div class="modal-overlay" id="checkoutModal" hidden role="dialog" aria-modal="true" aria-labelledby="checkoutModalTitle">
+    <div class="modal-backdrop" data-close-modal="checkoutModal"></div>
+    <div class="modal-dialog checkout-modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="section-eyebrow gold-text" data-i18n="checkout_eyebrow">تأكيد الطلب</span>
+          <h2 id="checkoutModalTitle" data-i18n="checkout_title">إتمام الشراء — KYMEET Perfumes</h2>
+        </div>
+        <button class="icon-btn" data-close-modal="checkoutModal" aria-label="إغلاق">✕</button>
+      </div>
+      <div class="checkout-body" id="checkoutBody">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Article / Policy Reader Modal -->
+  <div class="modal-overlay" id="readerModal" hidden role="dialog" aria-modal="true" aria-labelledby="readerModalTitle">
+    <div class="modal-backdrop" data-close-modal="readerModal"></div>
+    <div class="modal-dialog reader-modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="section-eyebrow gold-text" id="readerEyebrow">دليل كيميت</span>
+          <h2 id="readerModalTitle">عنوان المقال</h2>
+        </div>
+        <button class="icon-btn" data-close-modal="readerModal" aria-label="إغلاق">✕</button>
+      </div>
+      <div class="reader-body" id="readerBody"></div>
+    </div>
+  </div>
+
+  <!-- Floating Toast Notification Stack -->
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+  <!-- Floating Back-to-Top Button -->
+  <button class="back-to-top" id="backToTopBtn" aria-label="العودة للأعلى" hidden>↑</button>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="scripts/data.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>
